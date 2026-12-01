@@ -34,19 +34,6 @@ ADD A GALLERY PHOTO
      image file, the alt text and the caption, and set data-index to the next number.
   3. Add class="g-wide" to the <li> for a landscape photo that should span two columns.
 
-PUTTING IT ONLINE
-  Plain HTML, CSS and JavaScript: no server, database, login or forms.
-  Upload the whole folder, keeping css, js and images next to index.html.
 
-THE BEETLE
-  A yellow beetle wanders the page and runs from the cursor; after a while it walks home to
-  rest. Drag its house anywhere (the position is remembered). The beetle button in the header
-  sends it home or lets it out. It is hidden for visitors who turn on 'reduce motion'.
 
-CONTENT NOTES
-  - Testbed facts (30 devices, groups, timings, privacy, limitations) follow the
-    "Testbed Execution" document. Update them if the testbed changes.
-  - The site states that the testbed currently collects normal-operation data and
-    that controlled attack scenarios are planned. Change this once attacks are running.
-  - The hero network (clusters, aggregator, edge server, labelled data) is drawn in
-    index.html; the text shown when a node is tapped is in js/main.js (NODES).
+
